@@ -1,9 +1,6 @@
-<table align="center">
-  <tr valign="top">
-    <td width="56%"><img src="output/ascii-portrait.svg" width="100%" alt="ASCII portrait"/></td>
-    <td width="44%"><img src="output/neofetch.svg" width="100%" alt="About me — terminal info card"/></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="output/ascii-portrait.svg" width="60%" alt="ASCII portrait of Shaibah Raiyan"/>
+</p>
 
 <h1 align="center">Shaibah Raiyan</h1>
 
